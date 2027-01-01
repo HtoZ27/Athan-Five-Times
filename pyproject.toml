@@ -10,7 +10,7 @@ license = { text = "MIT" }
 requires-python = ">=3.10"
 dependencies = [
     "PySide6_Essentials==6.12.0",
-    "PySide6_Addons==6.12.0",
+    "PySide6_Addons==6.12.1",
     "adhan==0.1.1",
     "miniaudio==1.71",
     "cffi==1.16.0",
